@@ -1,4 +1,3 @@
-# vim test.py
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.chrome.options import Options
@@ -11,8 +10,6 @@ options.add_argument('--disable-dev-shm-usage')
 
 service = Service('/usr/bin/chromedriver')  # Explicit path to chromedriver
 driver = webdriver.Chrome(service=service, options=options)
-
-#driver = webdriver.Chrome(options=options)
 
 driver.get("https://www.selenium.dev/selenium/web/web-form.html")
 

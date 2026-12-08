@@ -1,1 +1,1 @@
-trigering selenium pipeline
+trigering selenium image pipeline
